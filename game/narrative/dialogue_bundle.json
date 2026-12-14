@@ -1,0 +1,55 @@
+{
+  "rooms": {
+    "room_01": {
+      "name": "Bar",
+      "look": "A dimly lit bar with a jukebox playing 80s hits. The bartender is nowhere to be found."
+    },
+    "room_02": {
+      "name": "Club",
+      "look": "A crowded club with a VIP section blocked off. The bouncer is giving you the stink eye."
+    },
+    "room_03": {
+      "name": "VIP Area",
+      "look": "The VIP area! A disco ball shines down as a bass line thumps. Just one more step..."
+    }
+  },
+  "hotspots": {
+    "hs_01_prop": {
+      "name": "Bar Counter",
+      "look": "A sticky bar counter with a neon sign reading 'LARRY'S LAST STAND' in bold, cracked letters.",
+      "hand": "Grab the counter. It's just a sticky bar counter. Nothing to see here.",
+      "zipper": "It's not zipped. Maybe it's a clue?"
+    },
+    "hs_01_item_01": {
+      "name": "Keycard",
+      "look": "A sleek silver keycard. Probably for the VIP door.",
+      "hand": "Pick it up. It's a keycard. Probably for the VIP door.",
+      "zipper": "It's not zipped. Maybe it's a clue?"
+    },
+    "hs_03_goal": {
+      "name": "VIP Door",
+      "look": "A sleek silver door with a 'VIP' sign. It's locked.",
+      "hand": "You need a VIP pass to enter. Or maybe a keycard?"
+    }
+  },
+  "npcs": {
+    "npc_01": {
+      "name": "Bouncer",
+      "look": "A muscular bouncer with a mustache. He's not amused.",
+      "talk": "You want to go VIP? Prove you're worth it!",
+      "trade_success": "He takes the keycard. Hand him the VIP pass!",
+      "wrong_item": "He scoffs. 'That's not a VIP pass!'"
+    }
+  },
+  "items": {
+    "item_01": {
+      "name": "Keycard",
+      "look": "A sleek silver keycard. Probably for the VIP door."
+    },
+    "item_02": {
+      "name": "VIP Pass",
+      "look": "A golden VIP pass with 'Larry's Last Stand' stamped on it."
+    }
+  },
+  "win_text": "You've entered the VIP area! The bass is throbbing, the lights are flashing, and you're finally getting laid. Congratulations, Larry!"
+}
