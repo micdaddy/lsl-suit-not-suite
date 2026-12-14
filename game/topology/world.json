@@ -1,0 +1,14 @@
+﻿{
+  "start_room": "room_01",
+  "win_flag": "flag_entered_vip",
+  "rooms": {
+    "room_01": { "exits": { "east": "room_02" }, "hotspots": ["hs_01_prop", "hs_01_item_01"], "npcs": [] },
+    "room_02": { "exits": { "west": "room_01", "north": "room_03" }, "locked_exits": { "north": "flag_vip_pass" }, "hotspots": ["hs_02_prop"], "npcs": ["npc_01"] },
+    "room_03": { "exits": { "south": "room_02" }, "hotspots": ["hs_03_goal"], "npcs": [] }
+  },
+  "interactions": [
+    { "id": "act_get_01", "room": "room_01", "target": "hs_01_item_01", "verb": "hand", "requires": null, "gives": "item_01", "sets": null },
+    { "id": "act_trade_01", "room": "room_02", "target": "npc_01", "verb": "hand", "requires": "item_01", "gives": "item_02", "sets": "flag_vip_pass" },
+    { "id": "act_win", "room": "room_03", "target": "hs_03_goal", "verb": "hand", "requires": "item_02", "gives": null, "sets": "flag_entered_vip" }
+  ]
+}
